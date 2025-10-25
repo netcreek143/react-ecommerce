@@ -1,0 +1,30 @@
+.amazon-card {
+  border: 1px solid #e3e6e8;
+  border-radius: 12px;
+  transition: box-shadow .2s;
+  min-height: 350px;
+}
+
+.amazon-card:hover {
+  box-shadow: 0 8px 24px 0 rgba(15,17,17,.15);
+  border-color: #ffc107;
+}
+
+.card-img-top {
+  padding: 10px;
+  background: #f7fafc;
+}
+
+.btn-warning {
+  font-weight: 600;
+  color: #222;
+}
+
+@media (max-width: 767px) {
+  .card-img-top {
+    height: 120px !important;
+  }
+  .amazon-card {
+    min-height: 300px;
+  }
+}
